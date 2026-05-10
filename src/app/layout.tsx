@@ -7,16 +7,11 @@ import { CartDrawer } from "@/components/andalousi/cart-drawer";
 import { ProductQuickPreview } from "@/components/andalousi/product-quick-preview";
 import { WhatsAppFab } from "@/components/andalousi/whatsapp-fab";
 
-/** Every weight Google exposes for Tajawal via `next/font/google` (no 600). */
-type TajawalWeight = "200" | "300" | "400" | "500" | "700" | "800" | "900";
-
-const TAJAWAL_WEIGHTS = ["300", "400", "500", "700", "800"] as const satisfies readonly TajawalWeight[];
-
 const tajawal = Tajawal({
   subsets: ["arabic", "latin"],
-  weight: [...TAJAWAL_WEIGHTS],
-  variable: "--font-tajawal",
+  weight: ["400", "500", "700"],
   display: "swap",
+  variable: "--font-tajawal",
   adjustFontFallback: true,
 });
 
