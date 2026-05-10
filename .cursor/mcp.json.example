@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "gemini-mcp-bridge": {
+      "command": "node",
+      "args": ["${workspaceFolder}/tools/mcp-gemini/src/index.js"],
+      "env": {
+        "GEMINI_API_KEY": "",
+        "GEMINI_MODEL": "gemini-2.0-flash"
+      }
+    },
+    "exa": {
+      "command": "npx",
+      "args": ["-y", "exa-mcp-server"],
+      "env": {
+        "EXA_API_KEY": ""
+      }
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+.next
+node_modules
+playwright-report
+test-results
+coverage
+tools/mcp-gemini/node_modules
